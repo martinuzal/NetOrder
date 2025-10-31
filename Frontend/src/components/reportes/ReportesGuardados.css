@@ -1,0 +1,166 @@
+.reportes-guardados {
+  padding: 24px;
+}
+
+.reportes-guardados .empty-state {
+  text-align: center;
+  padding: 80px 24px;
+  color: #9ca3af;
+}
+
+.reportes-guardados .empty-state .material-icons-outlined {
+  font-size: 80px;
+  opacity: 0.3;
+  display: block;
+  margin-bottom: 24px;
+}
+
+.reportes-guardados .empty-state h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  color: #6b7280;
+}
+
+.reportes-guardados .empty-state p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.reportes-section {
+  margin-bottom: 48px;
+}
+
+.reportes-section h2 {
+  margin: 0 0 24px 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.reportes-section h2 .material-icons-outlined {
+  color: #6b7280;
+  font-size: 24px;
+}
+
+.reportes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.reporte-guardado-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.2s;
+}
+
+.reporte-guardado-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-color: #d1d5db;
+}
+
+.reporte-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.tipo-icon {
+  font-size: 32px;
+  color: #4f46e5;
+}
+
+.btn-favorito {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background 0.2s;
+  color: #9ca3af;
+}
+
+.btn-favorito:hover {
+  background: #f3f4f6;
+}
+
+.btn-favorito.active {
+  color: #fbbf24;
+}
+
+.btn-favorito .material-icons-outlined {
+  font-size: 24px;
+}
+
+.reporte-card-body h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.tipo-reporte {
+  margin: 0 0 16px 0;
+  font-size: 13px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.reporte-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.meta-item {
+  font-size: 12px;
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-item .material-icons-outlined {
+  font-size: 16px;
+}
+
+.reporte-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.btn-ejecutar {
+  flex: 1;
+}
+
+.btn-icon-only {
+  padding: 10px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+}
+
+.btn-icon-only:hover {
+  background: #f3f4f6;
+  border-color: #d1d5db;
+  color: #dc2626;
+}
+
+.btn-icon-only .material-icons-outlined {
+  font-size: 20px;
+}

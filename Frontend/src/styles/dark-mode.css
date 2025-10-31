@@ -1,0 +1,304 @@
+/* Estilos globales para dark mode */
+
+[data-theme="dark"] {
+  /* Inputs y selects */
+  input,
+  select,
+  textarea {
+    background-color: var(--input-bg) !important;
+    border-color: var(--input-border) !important;
+    color: var(--text-primary) !important;
+  }
+
+  input:disabled,
+  select:disabled,
+  textarea:disabled {
+    background-color: var(--bg-tertiary) !important;
+    color: var(--text-tertiary) !important;
+  }
+
+  input:focus,
+  select:focus,
+  textarea:focus {
+    border-color: var(--accent-color) !important;
+  }
+
+  /* Fondos blancos a oscuros */
+  .cliente-form-container,
+  .cliente-form-improved,
+  .productos-section,
+  .carrito-section,
+  .page-placeholder,
+  .cliente-sugerencias,
+  [style*="background: white"],
+  [style*="background-color: white"],
+  [style*="background: #fff"],
+  [style*="background-color: #fff"],
+  [style*="background-color:#fff"],
+  [style*="background:#fff"] {
+    background: var(--bg-secondary) !important;
+  }
+
+  /* Contenedores con fondo gris claro */
+  .direcciones-section,
+  .direccion-item,
+  .direccion-card,
+  .form-row,
+  [style*="background: #f9fafb"],
+  [style*="background: #f3f4f6"],
+  [style*="background-color: #f9fafb"],
+  [style*="background-color: #f3f4f6"] {
+    background: var(--bg-tertiary) !important;
+  }
+
+  /* Textos oscuros a claros */
+  h1, h2, h3, h4, h5, h6,
+  .page-header h1,
+  .cliente-form-container h2,
+  .sidebar-title,
+  .cliente-nombre,
+  .menu-label {
+    color: var(--text-primary) !important;
+  }
+
+  /* Textos secundarios */
+  p, span, label,
+  .section-subtitle,
+  .welcome-message,
+  .form-group label,
+  .cliente-codigo {
+    color: var(--text-secondary) !important;
+  }
+
+  /* Bordes */
+  .sidebar,
+  .menu-section,
+  .form-group input,
+  .form-group select,
+  .direccion-item,
+  .direccion-card,
+  [style*="border: 1px solid #e0e0e0"],
+  [style*="border: 1px solid #ddd"],
+  [style*="border: 1px solid #e5e7eb"],
+  [style*="border-color: #e0e0e0"],
+  [style*="border-color: #ddd"] {
+    border-color: var(--border-color) !important;
+  }
+
+  /* Tooltips y popovers con fondo oscuro */
+  .sidebar.closed .menu-item:hover::after {
+    background-color: #3a3a3a !important;
+    color: var(--text-primary) !important;
+  }
+
+  /* Cliente selector en sidebar */
+  .cliente-search-input {
+    background-color: var(--input-bg) !important;
+    border-color: var(--input-border) !important;
+    color: var(--text-primary) !important;
+  }
+
+  .clientes-sugerencias {
+    background: var(--bg-secondary) !important;
+    border-color: var(--input-border) !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5) !important;
+  }
+
+  .cliente-sugerencia:hover {
+    background-color: var(--hover-bg) !important;
+  }
+
+  /* Pinned section sidebar */
+  .pinned-section {
+    background-color: var(--bg-tertiary) !important;
+  }
+
+  .pinned-item {
+    background-color: var(--bg-secondary) !important;
+    border-color: var(--border-color) !important;
+  }
+
+  /* Menu separator */
+  .menu-separator hr {
+    border-top-color: var(--border-color) !important;
+  }
+
+  /* Submenu */
+  .submenu {
+    border-left-color: var(--border-color) !important;
+  }
+
+  /* Scrollbars */
+  .sidebar-content::-webkit-scrollbar-track {
+    background: transparent !important;
+  }
+
+  .sidebar-content::-webkit-scrollbar-thumb {
+    background: var(--border-color) !important;
+  }
+
+  .sidebar-content::-webkit-scrollbar-thumb:hover {
+    background: var(--text-tertiary) !important;
+  }
+
+  /* Sombras */
+  .cliente-form-container,
+  .productos-section,
+  .carrito-section,
+  .page-placeholder,
+  .clientes-sugerencias {
+    box-shadow: 0 2px 8px var(--shadow-color) !important;
+  }
+
+  /* Form actions */
+  .form-actions {
+    background: var(--bg-tertiary) !important;
+    border-top-color: var(--border-color) !important;
+  }
+
+  /* Cancel buttons */
+  .btn-cancel {
+    background: var(--bg-secondary) !important;
+    color: var(--text-secondary) !important;
+    border-color: var(--border-color) !important;
+  }
+
+  .btn-cancel:hover {
+    background: var(--hover-bg) !important;
+    color: var(--text-primary) !important;
+  }
+
+  /* Tabs */
+  .form-tabs {
+    border-bottom-color: var(--border-color) !important;
+  }
+
+  .tab-button {
+    color: var(--text-secondary) !important;
+  }
+
+  .tab-button:hover {
+    color: var(--text-primary) !important;
+    background: var(--hover-bg) !important;
+  }
+
+  .tab-button.active {
+    color: var(--accent-color) !important;
+  }
+
+  /* Keyboard hints */
+  .keyboard-hints kbd {
+    background: var(--bg-tertiary) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-primary) !important;
+  }
+
+  /* Info sections */
+  .info-section h3 {
+    color: var(--text-primary) !important;
+  }
+
+  .order-item {
+    background: var(--bg-tertiary) !important;
+    border-color: var(--border-color) !important;
+  }
+
+  .order-number {
+    color: var(--text-primary) !important;
+  }
+
+  .order-date {
+    color: var(--text-secondary) !important;
+  }
+
+  /* Empty states */
+  .empty-state {
+    background: var(--bg-secondary) !important;
+    border-color: var(--border-color) !important;
+  }
+
+  .empty-state p {
+    color: var(--text-secondary) !important;
+  }
+
+  .no-data {
+    color: var(--text-secondary) !important;
+  }
+
+  /* Modified and error states - mantener colores originales pero ajustar opacidad */
+  .form-control.error {
+    background-color: rgba(254, 242, 242, 0.1) !important;
+  }
+
+  .form-control.modified {
+    background-color: rgba(240, 253, 244, 0.1) !important;
+  }
+
+  /* Geocode results */
+  .geocode-result {
+    background: var(--bg-secondary) !important;
+    color: var(--text-secondary) !important;
+  }
+
+  /* Carga Pedidos específico */
+  .page-header h1 {
+    color: var(--text-primary) !important;
+  }
+
+  .welcome-message strong {
+    color: var(--accent-color) !important;
+  }
+
+  /* Alert messages - mantener colores pero ajustar para dark mode */
+  .alert-error {
+    background-color: rgba(220, 38, 38, 0.15) !important;
+    color: #fca5a5 !important;
+    border-color: rgba(220, 38, 38, 0.3) !important;
+  }
+
+  .alert-success {
+    background-color: rgba(16, 185, 129, 0.15) !important;
+    color: #6ee7b7 !important;
+    border-color: rgba(16, 185, 129, 0.3) !important;
+  }
+
+  /* Cliente selector específico */
+  .cliente-selector-container {
+    background-color: var(--bg-tertiary) !important;
+    border-bottom-color: var(--border-color) !important;
+  }
+
+  .loading-clientes {
+    color: var(--text-secondary) !important;
+  }
+
+  /* Remove zone */
+  .pinned-drop-zone.empty {
+    border-color: var(--border-color) !important;
+  }
+
+  /* Pin icons */
+  .pin-icon,
+  .expand-icon {
+    color: var(--text-secondary) !important;
+  }
+
+  .pin-icon:hover {
+    background-color: var(--hover-bg) !important;
+  }
+
+  /* Remove pinned button */
+  .remove-pinned-btn {
+    color: var(--text-secondary) !important;
+  }
+
+  .btn-icon:hover {
+    background: var(--hover-bg) !important;
+    color: var(--text-primary) !important;
+  }
+
+  /* Search icon */
+  .search-icon {
+    color: var(--text-tertiary) !important;
+  }
+}

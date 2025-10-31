@@ -1,0 +1,192 @@
+.reporte-selector {
+  padding: 32px;
+}
+
+.tipos-reporte-grid h2 {
+  margin: 0 0 24px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.reporte-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.reporte-card {
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+}
+
+.reporte-card:hover {
+  border-color: #4f46e5;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.15);
+  transform: translateY(-2px);
+}
+
+.reporte-icon {
+  font-size: 48px;
+  color: #4f46e5;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.reporte-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.reporte-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.filtros-reporte {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.filtros-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.filtros-header h2 {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.filtros-header p {
+  margin: 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.btn-cambiar-tipo {
+  padding: 10px 16px;
+  border: 1px solid #d1d5db;
+  background: white;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6b7280;
+}
+
+.btn-cambiar-tipo:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+.filtros-container h3 {
+  margin: 0 0 24px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.filtro-group {
+  margin-bottom: 24px;
+}
+
+.filtro-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.periodo-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.periodo-buttons button {
+  padding: 8px 16px;
+  border: 1px solid #d1d5db;
+  background: white;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #6b7280;
+}
+
+.periodo-buttons button:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+.periodo-buttons button.active {
+  background: #4f46e5;
+  border-color: #4f46e5;
+  color: white;
+}
+
+.fecha-range {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fecha-range input[type="date"] {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.fecha-range span {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.filtro-group select,
+.filtro-group input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.filtros-actions {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+}
+
+.btn-generar {
+  min-width: 200px;
+}
+
+.spinning {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

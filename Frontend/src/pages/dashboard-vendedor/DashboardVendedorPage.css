@@ -1,0 +1,306 @@
+.dashboard-vendedor-page {
+  padding: 24px;
+  max-width: 100%;
+  width: 100%;
+  margin: 0;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.page-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 4px 0;
+}
+
+.page-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Selector de vendedor */
+.vendedor-selector {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.vendedor-selector label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.vendedor-select {
+  min-width: 250px;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  background: white;
+  cursor: pointer;
+}
+
+.vendedor-select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Tarjeta de información del vendedor */
+.vendedor-info-card {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+}
+
+.vendedor-avatar-large {
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.vendedor-avatar-large .material-icons-outlined {
+  font-size: 48px;
+  color: white;
+}
+
+.vendedor-datos h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: white;
+  margin: 0 0 4px 0;
+}
+
+.vendedor-codigo {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0 0 12px 0;
+}
+
+.vendedor-contacto {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.vendedor-contacto span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: white;
+}
+
+.vendedor-contacto .material-icons-outlined {
+  font-size: 16px;
+}
+
+/* Sección de gráfico de ventas */
+.ventas-chart-section {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.ventas-chart-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 20px 0;
+}
+
+.ventas-chart-section h3 .material-icons-outlined {
+  font-size: 24px;
+  color: #3b82f6;
+}
+
+.chart-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  height: 250px;
+  padding: 20px 0;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.chart-bar-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  height: 100%;
+}
+
+.chart-bar {
+  width: 100%;
+  background: linear-gradient(to top, #3b82f6, #60a5fa);
+  border-radius: 4px 4px 0 0;
+  position: relative;
+  transition: all 0.3s;
+  cursor: pointer;
+  min-height: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 8px;
+}
+
+.chart-bar:hover {
+  background: linear-gradient(to top, #2563eb, #3b82f6);
+  transform: translateY(-2px);
+}
+
+.bar-value {
+  font-size: 10px;
+  color: white;
+  font-weight: 600;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  white-space: nowrap;
+}
+
+.chart-label {
+  font-size: 11px;
+  color: #6b7280;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+/* Grid de performance */
+.performance-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.performance-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.performance-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 16px 0;
+}
+
+.performance-card h3 .material-icons-outlined {
+  font-size: 20px;
+  color: #3b82f6;
+}
+
+.performance-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.rank-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.rank-number {
+  font-size: 48px;
+  font-weight: 700;
+  color: #3b82f6;
+  line-height: 1;
+}
+
+.rank-label {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.last-order,
+.streak {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 16px;
+  color: #6b7280;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard-vendedor-page {
+    padding: 16px;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .vendedor-selector {
+    width: 100%;
+  }
+
+  .vendedor-select {
+    width: 100%;
+  }
+
+  .vendedor-info-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .vendedor-contacto {
+    justify-content: center;
+  }
+
+  .chart-container {
+    height: 200px;
+  }
+
+  .bar-value {
+    font-size: 8px;
+  }
+
+  .performance-grid {
+    grid-template-columns: 1fr;
+  }
+}

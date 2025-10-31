@@ -1,0 +1,35 @@
+
+BackOffice web a partir de la estructura de base de datos en react para frontend y netcore para backend.
+el script de la estructura de la base de datos se enceuntra en Estructura.sql
+
+
+Modulos:
+    1 Maestro de clientes
+        1.1 CRUD clientes
+        1.2 Visualizacion de cuenta corriente
+
+    2 Maestro de productos
+
+    3 Modulo de condiciones comerciales.
+        3.1 Grupo de precios 
+        3.2 Lista de precios en cascada dependiendo del grupo.
+        
+    4 Maestro de fuerza de ventas
+        4.1 Vendedores
+        4.2 Supervisores
+
+    5 Asignacion de clientes a Vendedores
+
+    6 Consulta de operaciones
+        6.1 Pedidos cargados
+        6.2 devoluciones
+        6.3 cobranzas
+        6.4 Visitas
+        6.5 Liquidaciones de cobranzas
+
+    7 Administracion
+        7.1 Gestion de usuarios Moviles
+        7.2 Gestion de usuarios NetOrder Online
+
+    7 dashbord / reportes
+    

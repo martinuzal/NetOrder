@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(copy:*)",
+      "Bash(del c:WorksNetOrderBackOfficeAIBackendNetOrderBackOffice.APIControllersLiquidacionesController.cs)",
+      "Bash(del \"C:\\Works\\NetOrderBackOfficeAI\\Frontend\\src\\pages\\bancos\\BancosPage.css\")",
+      "Bash(dotnet build:*)",
+      "Bash(dotnet run:*)",
+      "Bash(timeout /t 5)",
+      "Bash(curl:*)",
+      "Bash(timeout:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(npm run dev:*)",
+      "Bash(del \"C:\\Works\\NetOrderBackOfficeAI\\Frontend\\src\\pages\\polcom\\PolComPage.tsx\")",
+      "Bash(taskkill:*)",
+      "Bash(del \"C:\\Works\\NetOrderBackOfficeAI\\Frontend\\src\\pages\\vendedores\\VendedoresPage.css\")",
+      "Bash(python -m json.tool:*)",
+      "Bash(del \"C:\\Works\\NetOrderBackOfficeAI\\Backend\\NetOrderBackOffice.API\\DTOs\\ClienteDashboardDto.cs\")",
+      "Bash(npx vite build)",
+      "Bash(cmd //c \"robocopy Frontend\\dist Deploy\\QA\\Frontend /MIR /NFL /NDL /NP && robocopy Deploy\\QA\\Frontend \\solsrv20.solutica\\wwwRootDesa\\_noFront /MIR /NFL /NDL /NP\")",
+      "Bash(cmd //c \"echo ^<?xml version=\"\"1.0\"\" encoding=\"\"utf-8\"\"?^>^<configuration^>^<system.webServer^>^<rewrite^>^<rules^>^<rule name=\"\"React Routes\"\" stopProcessing=\"\"true\"\"^>^<match url=\"\".*\"\" /^>^<conditions logicalGrouping=\"\"MatchAll\"\"^>^<add input=\"\"{REQUEST_FILENAME}\"\" matchType=\"\"IsFile\"\" negate=\"\"true\"\" /^>^<add input=\"\"{REQUEST_FILENAME}\"\" matchType=\"\"IsDirectory\"\" negate=\"\"true\"\" /^>^</conditions^>^<action type=\"\"Rewrite\"\" url=\"\"/\"\" /^>^</rule^>^</rules^>^</rewrite^>^</system.webServer^>^</configuration^> > Deploy\\QA\\Frontend\\web.config && robocopy Deploy\\QA\\Frontend \\solsrv20.solutica\\wwwRootDesa\\_noFront /MIR /NFL /NDL /NP\")",
+      "Bash(cmd //c \"echo ^<?xml version=\"\"1.0\"\" encoding=\"\"utf-8\"\"?^>^<configuration^>^<system.webServer^>^<rewrite^>^<rules^>^<rule name=\"\"React Routes\"\" stopProcessing=\"\"true\"\"^>^<match url=\"\".*\"\" /^>^<conditions logicalGrouping=\"\"MatchAll\"\"^>^<add input=\"\"{REQUEST_FILENAME}\"\" matchType=\"\"IsFile\"\" negate=\"\"true\"\" /^>^<add input=\"\"{REQUEST_FILENAME}\"\" matchType=\"\"IsDirectory\"\" negate=\"\"true\"\" /^>^</conditions^>^<action type=\"\"Rewrite\"\" url=\"\"/\"\" /^>^</rule^>^</rules^>^</rewrite^>^</system.webServer^>^</configuration^> > Frontend\\dist\\web.config && robocopy Frontend\\dist Deploy\\QA\\Frontend /MIR /NFL /NDL /NP && robocopy Deploy\\QA\\Frontend \\solsrv20.solutica\\wwwRootDesa\\_noFront /MIR /NFL /NDL /NP\")",
+      "Bash(cmd //c \"robocopy Deploy\\QA\\Frontend \\solsrv20.solutica\\wwwRootDesa\\_noFront /MIR /NFL /NDL /NP\")",
+      "Bash(dotnet publish:*)",
+      "Bash(find:*)",
+      "Bash(npx vite build:*)",
+      "Bash(cmd //c \"echo ^<?xml version=\"\"1.0\"\" encoding=\"\"utf-8\"\"?^>^<configuration^>^<system.webServer^>^<rewrite^>^<rules^>^<rule name=\"\"React Routes\"\" stopProcessing=\"\"true\"\"^>^<match url=\"\".*\"\" /^>^<conditions logicalGrouping=\"\"MatchAll\"\"^>^<add input=\"\"{REQUEST_FILENAME}\"\" matchType=\"\"IsFile\"\" negate=\"\"true\"\" /^>^<add input=\"\"{REQUEST_FILENAME}\"\" matchType=\"\"IsDirectory\"\" negate=\"\"true\"\" /^>^</conditions^>^<action type=\"\"Rewrite\"\" url=\"\"/\"\" /^>^</rule^>^</rules^>^</rewrite^>^</system.webServer^>^</configuration^> > Deploy\\QA\\Frontend\\web.config\")",
+      "Bash(dotnet ef migrations:*)",
+      "Bash(dotnet tool install:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

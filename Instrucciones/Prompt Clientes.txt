@@ -1,0 +1,5 @@
+Alimentase de la tabla clientes
+Filtros:
+    Codigo 
+    Descripcion
+    vandedor asociado
